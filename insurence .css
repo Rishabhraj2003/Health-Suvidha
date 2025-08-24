@@ -1,0 +1,48 @@
+/* Navigation Bar Styles */
+nav {
+    background-color: #0f0e0e; 
+    color: white;        
+    padding: 15px 0;        
+    text-align: center;     
+    position: sticky;     
+    top: 0;
+    z-index: 1000;         
+}
+
+/* Style for anchor tags inside the navbar */
+nav a {
+    color: white;              
+    text-decoration: none;      
+    padding: 12px 20px;         
+    margin: 0 15px;             
+    font-size: 18px;            
+    transition: background-color 0.3s, color 0.3s;  
+}
+
+/* Hover effect for the links */
+nav a:hover {
+    background-color: #4CAF50;  
+    color: white;               
+    border-radius: 5px;         
+}
+
+/* Active link (for example, when the page section is active) */
+nav a.active {
+    background-color: #4CAF50; 
+    color: white;               
+    font-weight: bold;         
+}
+
+
+/* .nav-logo{
+    height: 50px;
+    width: 113px;
+}
+
+
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+} */

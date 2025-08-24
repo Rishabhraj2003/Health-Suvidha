@@ -1,0 +1,358 @@
+body {
+    font-family: serif;
+    /* color: #080501; */
+    color: yellow;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    
+}
+/* Call Icon Button */
+.call-icon {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+   
+}
+
+.round-button {
+    display: inline-block;
+    width: 60px; 
+    height: 60px;
+    background-image: url('callicon.jpg'); /* Use your phone icon image */
+    background-size: cover;
+    background-position: center;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.round-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.1); 
+}
+
+.round-button:active {
+    transform: scale(0.9);
+}
+
+.round-button i {
+    font-size: 24px;
+}
+
+h1{
+    color:#F8F9F9
+ }
+/* nav{
+    display: flex;
+} */
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    /* display: flex;. */
+    text-align:center;
+    /* line-height: 10px; */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0; 
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+nav ul li :hover {
+    background-color: #4c70af;  
+    color: white;               
+    border-radius: 10px;  
+    border-style:double
+}
+
+section {
+    background-size: cover;
+    height: 100%;
+    width: auto;
+    padding: 20px;
+    /* margin: 20px; */
+    background: #ffffff;
+    border-radius: 5px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+h2{
+    color:white;
+}
+
+h3{
+    color: #4CAF50;
+}
+section{
+    /* background-image: url(doc2.jpeg); */
+    /* background-image: url(doctor1.jpg); */
+    background-image: url(doc1.webp);
+    background-size:cover;
+    width: auto;
+    height: fit-content;
+}
+
+button{
+    background-color: burlywood ;
+    color: black;
+    border-radius: 5px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #35424a;
+    color: #ffffff;
+    /* position: fixed; */
+    width: 100%;
+    bottom: 0;
+}
+
+
+.herosection{
+    /* background-image: url(imgdoc.jpg); */
+    /* background-image: url(doctor1.jpg) ; */
+    background-size: cover;
+    height: 230px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 350px;
+}
+
+
+header h3 {
+    margin: 0;
+    font-size: 36px;
+}
+
+/* Services Section  */
+.services {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    background-color: #fff;
+}
+.service {
+    background-color: #f4f4f4;
+    margin: 0 15px;
+    padding: 30px;
+    border-radius: 8px;
+    width: 250px;
+    text-align: center;
+}
+.service h3 {
+    color: #4CAF50;
+}
+.service p {
+    color: #777;
+}
+
+/* Benefits Section  */
+.benefits {
+    padding: 50px 20px;
+    background-color: #e9f7e4;
+     /* background-color: red; */
+
+
+}
+.benefits h2 {
+    text-align: center;
+    /* color: #4CAF50; */
+    color: red;
+}
+.benefits ul {
+    list-style-type: none;
+    padding: 0;
+}
+.benefits li {
+    font-size: 18px;
+    padding: 10px 0;
+}
+
+/* Call to Action Section  */
+.cta {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+.cta h2 {
+    font-size: 32px;
+}
+.cta p {
+    font-size: 20px;
+    margin: 10px 0;}
+
+
+.nav-logo{
+        height: 100px;
+        width: 113px;
+        /* align-items: center; */
+        justify-items: center;
+        display: flex;
+}
+    
+    
+.logo{
+        background-image: url(logo.webp);
+        background-size: cover;
+        height: 100px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        /* justify-content: center; */
+}
+
+.container {
+    padding: 20px;
+}
+ .medicine {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: white;
+} 
+/* .medicine h3 {
+    margin: 0;
+} */
+.medicine p {
+    margin: 5px 0;
+}
+.medicine button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.medicine button:hover {
+    background-color: #218838;
+}
+
+.plan {
+    /* background-color: #e7f3fe; */
+    background-color:  #007BFF;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #007BFF;
+}
+
+
+ /* .container {
+    background-color: #e7f3fe;
+    background-color:  white;
+ }  */
+
+.medicine {
+    /* background-color: #e7f3fe; */
+    background-color:  #4187d1;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #007BFF;
+}
+
+.medicine h3{
+    color: red;
+}
+
+
+b{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+/* General Styling for Services Section */
+#kam {
+    background-color: #f4f4f4;  /* Light gray background */
+    padding: 50px 20px;
+    text-align: center;
+    text-align:center;
+    
+}
+
+#kam h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Service Cards Styling */
+.kam {
+    align-items: center;
+    text-align: center;
+    display: flexbox;
+    width: 30%;
+    margin: 10px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.kam h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.kam p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+
+}
+
+/* Hover effect for service cards */
+.kam:hover {
+    transform: translateY(-10px); /* Slight lift effect */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .kam {
+        width: 45%;  /* 2 services per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .kam {
+        width: 90%;  /* 1 service per row on very small screens */
+    }
+}
+
+
+
+
+
+
+  
